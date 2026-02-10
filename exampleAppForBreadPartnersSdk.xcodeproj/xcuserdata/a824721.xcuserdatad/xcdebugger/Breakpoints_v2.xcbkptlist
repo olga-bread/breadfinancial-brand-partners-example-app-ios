@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "7C204168-D822-4E97-B051-423EF2103FB2"
+   type = "1"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "A52E620B-CF21-42AA-962B-5334A2FF1CF4"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "../../Library/Developer/Xcode/DerivedData/testAppForSwift-dmblcwidgvdhwgcgfozszcpfmjlb/SourcePackages/checkouts/breadfinancial-brand-partners-ios-swift/Sources/BreadPartnersSDK/Core/Extensions/RTPSApiExtension.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "250"
+            endingLineNumber = "250"
+            landmarkName = "handleRTPSPlacementResponse(merchantConfiguration:placementsConfiguration:splitTextAndAction:openPlacementExperience:forSwiftUI:logger:callback:_:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "BA951D36-6F08-4EC6-A7FC-B02FB3B50739"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "../../Library/Developer/Xcode/DerivedData/testAppForSwift-dmblcwidgvdhwgcgfozszcpfmjlb/SourcePackages/checkouts/breadfinancial-brand-partners-ios-swift/Sources/BreadPartnersSDK/Core/Extensions/RTPSApiExtension.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "196"
+            endingLineNumber = "196"
+            landmarkName = "handleRTPSPlacementResponse(merchantConfiguration:placementsConfiguration:splitTextAndAction:openPlacementExperience:forSwiftUI:logger:callback:_:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "7C7C8F28-56BF-41D7-B9E7-CCF03513317B"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "../../Library/Developer/Xcode/DerivedData/testAppForSwift-dmblcwidgvdhwgcgfozszcpfmjlb/SourcePackages/checkouts/breadfinancial-brand-partners-ios-swift/Sources/BreadPartnersSDK/Core/Extensions/RTPSApiExtension.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "109"
+            endingLineNumber = "109"
+            landmarkName = "preScreenLookupCall(merchantConfiguration:placementsConfiguration:splitTextAndAction:openPlacementExperience:forSwiftUI:logger:callback:token:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "7C7C8F28-56BF-41D7-B9E7-CCF03513317B - 8b57e3c40a11afa"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(8) suspend resume partial function for BreadPartnersSDKSwift.BreadPartnersSDK.preScreenLookupCall(merchantConfiguration: BreadPartnersSDKSwift.MerchantConfiguration, placementsConfiguration: BreadPartnersSDKSwift.PlacementConfiguration, splitTextAndAction: Swift.Bool, openPlacementExperience: Swift.Bool, forSwiftUI: Swift.Bool, logger: BreadPartnersSDKSwift.Logger, callback: (BreadPartnersSDKSwift.BreadPartnerEvents) -&gt; (), token: Swift.String) async -&gt; ()"
+                  moduleName = "testAppForSwift.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/a824721/Library/Developer/Xcode/DerivedData/testAppForSwift-dmblcwidgvdhwgcgfozszcpfmjlb/SourcePackages/checkouts/breadfinancial-brand-partners-ios-swift/Sources/BreadPartnersSDK/Core/Extensions/RTPSApiExtension.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "109"
+                  endingLineNumber = "109">
+               </Location>
+               <Location
+                  uuid = "7C7C8F28-56BF-41D7-B9E7-CCF03513317B - f49c33f0687594fb"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(9) suspend resume partial function for BreadPartnersSDKSwift.BreadPartnersSDK.preScreenLookupCall(merchantConfiguration: BreadPartnersSDKSwift.MerchantConfiguration, placementsConfiguration: BreadPartnersSDKSwift.PlacementConfiguration, splitTextAndAction: Swift.Bool, openPlacementExperience: Swift.Bool, forSwiftUI: Swift.Bool, logger: BreadPartnersSDKSwift.Logger, callback: (BreadPartnersSDKSwift.BreadPartnerEvents) -&gt; (), token: Swift.String) async -&gt; ()"
+                  moduleName = "testAppForSwift.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/a824721/Library/Developer/Xcode/DerivedData/testAppForSwift-dmblcwidgvdhwgcgfozszcpfmjlb/SourcePackages/checkouts/breadfinancial-brand-partners-ios-swift/Sources/BreadPartnersSDK/Core/Extensions/RTPSApiExtension.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "109"
+                  endingLineNumber = "109">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "9EC8A43B-BB9A-42BB-9917-545325C6473D"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "../../Library/Developer/Xcode/DerivedData/testAppForSwift-dmblcwidgvdhwgcgfozszcpfmjlb/SourcePackages/checkouts/breadfinancial-brand-partners-ios-swift/Sources/BreadPartnersSDK/Core/Extensions/RTPSApiExtension.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "155"
+            endingLineNumber = "155"
+            landmarkName = "fetchRTPSData(merchantConfiguration:placementsConfiguration:splitTextAndAction:openPlacementExperience:forSwiftUI:logger:callback:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "9EC8A43B-BB9A-42BB-9917-545325C6473D - b9cb38a8e52c7159"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(3) suspend resume partial function for BreadPartnersSDKSwift.BreadPartnersSDK.fetchRTPSData(merchantConfiguration: BreadPartnersSDKSwift.MerchantConfiguration, placementsConfiguration: BreadPartnersSDKSwift.PlacementConfiguration, splitTextAndAction: Swift.Bool, openPlacementExperience: Swift.Bool, forSwiftUI: Swift.Bool, logger: BreadPartnersSDKSwift.Logger, callback: (BreadPartnersSDKSwift.BreadPartnerEvents) -&gt; ()) async -&gt; ()"
+                  moduleName = "testAppForSwift.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/a824721/Library/Developer/Xcode/DerivedData/testAppForSwift-dmblcwidgvdhwgcgfozszcpfmjlb/SourcePackages/checkouts/breadfinancial-brand-partners-ios-swift/Sources/BreadPartnersSDK/Core/Extensions/RTPSApiExtension.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "155"
+                  endingLineNumber = "155">
+               </Location>
+               <Location
+                  uuid = "9EC8A43B-BB9A-42BB-9917-545325C6473D - 6bbf36dea37c6769"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(4) await resume partial function for BreadPartnersSDKSwift.BreadPartnersSDK.fetchRTPSData(merchantConfiguration: BreadPartnersSDKSwift.MerchantConfiguration, placementsConfiguration: BreadPartnersSDKSwift.PlacementConfiguration, splitTextAndAction: Swift.Bool, openPlacementExperience: Swift.Bool, forSwiftUI: Swift.Bool, logger: BreadPartnersSDKSwift.Logger, callback: (BreadPartnersSDKSwift.BreadPartnerEvents) -&gt; ()) async -&gt; ()"
+                  moduleName = "testAppForSwift.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/a824721/Library/Developer/Xcode/DerivedData/testAppForSwift-dmblcwidgvdhwgcgfozszcpfmjlb/SourcePackages/checkouts/breadfinancial-brand-partners-ios-swift/Sources/BreadPartnersSDK/Core/Extensions/RTPSApiExtension.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "155"
+                  endingLineNumber = "155">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "AD5039FA-5647-4AD0-9231-65C6B0BE7F14"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "../../Library/Developer/Xcode/DerivedData/testAppForSwift-dmblcwidgvdhwgcgfozszcpfmjlb/SourcePackages/checkouts/breadfinancial-brand-partners-ios-swift/Sources/BreadPartnersSDK/Core/Extensions/RTPSApiExtension.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "158"
+            endingLineNumber = "158"
+            landmarkName = "fetchRTPSData(merchantConfiguration:placementsConfiguration:splitTextAndAction:openPlacementExperience:forSwiftUI:logger:callback:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "AD5039FA-5647-4AD0-9231-65C6B0BE7F14 - 6bbf36dea37c66cc"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(4) await resume partial function for BreadPartnersSDKSwift.BreadPartnersSDK.fetchRTPSData(merchantConfiguration: BreadPartnersSDKSwift.MerchantConfiguration, placementsConfiguration: BreadPartnersSDKSwift.PlacementConfiguration, splitTextAndAction: Swift.Bool, openPlacementExperience: Swift.Bool, forSwiftUI: Swift.Bool, logger: BreadPartnersSDKSwift.Logger, callback: (BreadPartnersSDKSwift.BreadPartnerEvents) -&gt; ()) async -&gt; ()"
+                  moduleName = "testAppForSwift.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/a824721/Library/Developer/Xcode/DerivedData/testAppForSwift-dmblcwidgvdhwgcgfozszcpfmjlb/SourcePackages/checkouts/breadfinancial-brand-partners-ios-swift/Sources/BreadPartnersSDK/Core/Extensions/RTPSApiExtension.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "158"
+                  endingLineNumber = "158">
+               </Location>
+               <Location
+                  uuid = "AD5039FA-5647-4AD0-9231-65C6B0BE7F14 - f96942015f9384cf"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(5) await resume partial function for BreadPartnersSDKSwift.BreadPartnersSDK.fetchRTPSData(merchantConfiguration: BreadPartnersSDKSwift.MerchantConfiguration, placementsConfiguration: BreadPartnersSDKSwift.PlacementConfiguration, splitTextAndAction: Swift.Bool, openPlacementExperience: Swift.Bool, forSwiftUI: Swift.Bool, logger: BreadPartnersSDKSwift.Logger, callback: (BreadPartnersSDKSwift.BreadPartnerEvents) -&gt; ()) async -&gt; ()"
+                  moduleName = "testAppForSwift.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/a824721/Library/Developer/Xcode/DerivedData/testAppForSwift-dmblcwidgvdhwgcgfozszcpfmjlb/SourcePackages/checkouts/breadfinancial-brand-partners-ios-swift/Sources/BreadPartnersSDK/Core/Extensions/RTPSApiExtension.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "158"
+                  endingLineNumber = "158">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "C8933554-4FE1-496B-B89C-B71FB6023968"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "../../Library/Developer/Xcode/DerivedData/testAppForSwift-dmblcwidgvdhwgcgfozszcpfmjlb/SourcePackages/checkouts/breadfinancial-brand-partners-ios-swift/Sources/BreadPartnersSDK/Core/Extensions/RTPSApiExtension.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "167"
+            endingLineNumber = "167"
+            landmarkName = "fetchRTPSData(merchantConfiguration:placementsConfiguration:splitTextAndAction:openPlacementExperience:forSwiftUI:logger:callback:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>

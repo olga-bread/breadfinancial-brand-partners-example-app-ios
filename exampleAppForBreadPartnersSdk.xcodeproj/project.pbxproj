@@ -6,14 +6,43 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		E339BF522EE9FF7800F7FB5C /* BreadPartnersSDKSwift in Frameworks */ = {isa = PBXBuildFile; productRef = E339BF512EE9FF7800F7FB5C /* BreadPartnersSDKSwift */; };
+		E346ECA62EBBAE890037771D /* BreadPartnersSDKSwift in Frameworks */ = {isa = PBXBuildFile; productRef = E346ECA52EBBAE890037771D /* BreadPartnersSDKSwift */; };
+		E3830E442ED626C40058E3E3 /* BreadPartnersSDKSwift in Frameworks */ = {isa = PBXBuildFile; productRef = E3830E432ED626C40058E3E3 /* BreadPartnersSDKSwift */; };
+		E3830E6F2ED778930058E3E3 /* BreadPartnersSDKSwift in Frameworks */ = {isa = PBXBuildFile; productRef = E3830E6E2ED778930058E3E3 /* BreadPartnersSDKSwift */; };
+		E38721BB2ECB820000D74561 /* BreadPartnersSDKSwift in Frameworks */ = {isa = PBXBuildFile; productRef = E38721BA2ECB820000D74561 /* BreadPartnersSDKSwift */; };
+		E38721C82ECB867F00D74561 /* BreadPartnersSDKSwift in Frameworks */ = {isa = PBXBuildFile; productRef = E38721C72ECB867F00D74561 /* BreadPartnersSDKSwift */; };
+		E38721D52ECBAB5200D74561 /* BreadPartnersSDKSwift in Frameworks */ = {isa = PBXBuildFile; productRef = E38721D42ECBAB5200D74561 /* BreadPartnersSDKSwift */; };
+		E38721E22ECBB0AD00D74561 /* BreadPartnersSDKSwift in Frameworks */ = {isa = PBXBuildFile; productRef = E38721E12ECBB0AD00D74561 /* BreadPartnersSDKSwift */; };
+		E38721F92ECBB1E100D74561 /* BreadPartnersSDKSwift in Frameworks */ = {isa = PBXBuildFile; productRef = E38721F82ECBB1E100D74561 /* BreadPartnersSDKSwift */; };
+		E38722062ECBB26300D74561 /* BreadPartnersSDKSwift in Frameworks */ = {isa = PBXBuildFile; productRef = E38722052ECBB26300D74561 /* BreadPartnersSDKSwift */; };
+		E38722132ECBC0D500D74561 /* BreadPartnersSDKSwift in Frameworks */ = {isa = PBXBuildFile; productRef = E38722122ECBC0D500D74561 /* BreadPartnersSDKSwift */; };
+		E3B1268B2EE22FD30011E282 /* BreadPartnersSDKSwift in Frameworks */ = {isa = PBXBuildFile; productRef = E3B1268A2EE22FD30011E282 /* BreadPartnersSDKSwift */; };
+		E3EDB16A2EF3485D005AE3FB /* BreadPartnersSDKSwift in Frameworks */ = {isa = PBXBuildFile; productRef = E3EDB1692EF3485D005AE3FB /* BreadPartnersSDKSwift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
-		43FFB8452E8B37C100656371 /* testAppForSwift.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = testAppForSwift.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		43FFB8452E8B37C100656371 /* exampleAppForBreadPartnersSdk.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = exampleAppForBreadPartnersSdk.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		E3D4686C2E8ED84E0047FF41 /* Exceptions for "exampleAppForBreadPartnersSdk" folder in "exampleAppForBreadPartnersSdk" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 43FFB8442E8B37C100656371 /* exampleAppForBreadPartnersSdk */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		43FFB8472E8B37C100656371 /* testAppForSwift */ = {
+		43FFB8472E8B37C100656371 /* exampleAppForBreadPartnersSdk */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = testAppForSwift;
+			exceptions = (
+				E3D4686C2E8ED84E0047FF41 /* Exceptions for "exampleAppForBreadPartnersSdk" folder in "exampleAppForBreadPartnersSdk" target */,
+			);
+			path = exampleAppForBreadPartnersSdk;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -23,6 +52,19 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E346ECA62EBBAE890037771D /* BreadPartnersSDKSwift in Frameworks */,
+				E38722132ECBC0D500D74561 /* BreadPartnersSDKSwift in Frameworks */,
+				E38721D52ECBAB5200D74561 /* BreadPartnersSDKSwift in Frameworks */,
+				E38721BB2ECB820000D74561 /* BreadPartnersSDKSwift in Frameworks */,
+				E38721C82ECB867F00D74561 /* BreadPartnersSDKSwift in Frameworks */,
+				E339BF522EE9FF7800F7FB5C /* BreadPartnersSDKSwift in Frameworks */,
+				E38722062ECBB26300D74561 /* BreadPartnersSDKSwift in Frameworks */,
+				E38721E22ECBB0AD00D74561 /* BreadPartnersSDKSwift in Frameworks */,
+				E3B1268B2EE22FD30011E282 /* BreadPartnersSDKSwift in Frameworks */,
+				E38721F92ECBB1E100D74561 /* BreadPartnersSDKSwift in Frameworks */,
+				E3EDB16A2EF3485D005AE3FB /* BreadPartnersSDKSwift in Frameworks */,
+				E3830E442ED626C40058E3E3 /* BreadPartnersSDKSwift in Frameworks */,
+				E3830E6F2ED778930058E3E3 /* BreadPartnersSDKSwift in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -32,7 +74,7 @@
 		43FFB83C2E8B37C100656371 = {
 			isa = PBXGroup;
 			children = (
-				43FFB8472E8B37C100656371 /* testAppForSwift */,
+				43FFB8472E8B37C100656371 /* exampleAppForBreadPartnersSdk */,
 				43FFB8462E8B37C100656371 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +82,7 @@
 		43FFB8462E8B37C100656371 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				43FFB8452E8B37C100656371 /* testAppForSwift.app */,
+				43FFB8452E8B37C100656371 /* exampleAppForBreadPartnersSdk.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +90,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		43FFB8442E8B37C100656371 /* testAppForSwift */ = {
+		43FFB8442E8B37C100656371 /* exampleAppForBreadPartnersSdk */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 43FFB8502E8B37C300656371 /* Build configuration list for PBXNativeTarget "testAppForSwift" */;
+			buildConfigurationList = 43FFB8502E8B37C300656371 /* Build configuration list for PBXNativeTarget "exampleAppForBreadPartnersSdk" */;
 			buildPhases = (
 				43FFB8412E8B37C100656371 /* Sources */,
 				43FFB8422E8B37C100656371 /* Frameworks */,
@@ -61,13 +103,26 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				43FFB8472E8B37C100656371 /* testAppForSwift */,
+				43FFB8472E8B37C100656371 /* exampleAppForBreadPartnersSdk */,
 			);
-			name = testAppForSwift;
+			name = exampleAppForBreadPartnersSdk;
 			packageProductDependencies = (
+				E346ECA52EBBAE890037771D /* BreadPartnersSDKSwift */,
+				E38721BA2ECB820000D74561 /* BreadPartnersSDKSwift */,
+				E38721C72ECB867F00D74561 /* BreadPartnersSDKSwift */,
+				E38721D42ECBAB5200D74561 /* BreadPartnersSDKSwift */,
+				E38721E12ECBB0AD00D74561 /* BreadPartnersSDKSwift */,
+				E38721F82ECBB1E100D74561 /* BreadPartnersSDKSwift */,
+				E38722052ECBB26300D74561 /* BreadPartnersSDKSwift */,
+				E38722122ECBC0D500D74561 /* BreadPartnersSDKSwift */,
+				E3830E432ED626C40058E3E3 /* BreadPartnersSDKSwift */,
+				E3830E6E2ED778930058E3E3 /* BreadPartnersSDKSwift */,
+				E3B1268A2EE22FD30011E282 /* BreadPartnersSDKSwift */,
+				E339BF512EE9FF7800F7FB5C /* BreadPartnersSDKSwift */,
+				E3EDB1692EF3485D005AE3FB /* BreadPartnersSDKSwift */,
 			);
 			productName = testAppForSwift;
-			productReference = 43FFB8452E8B37C100656371 /* testAppForSwift.app */;
+			productReference = 43FFB8452E8B37C100656371 /* exampleAppForBreadPartnersSdk.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +140,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 43FFB8402E8B37C100656371 /* Build configuration list for PBXProject "testAppForSwift" */;
+			buildConfigurationList = 43FFB8402E8B37C100656371 /* Build configuration list for PBXProject "exampleAppForBreadPartnersSdk" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -94,12 +149,15 @@
 			);
 			mainGroup = 43FFB83C2E8B37C100656371;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				E3EDB1682EF3485D005AE3FB /* XCLocalSwiftPackageReference "../breadfinancial-brand-partners-ios-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 43FFB8462E8B37C100656371 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				43FFB8442E8B37C100656371 /* testAppForSwift */,
+				43FFB8442E8B37C100656371 /* exampleAppForBreadPartnersSdk */,
 			);
 		};
 /* End PBXProject section */
@@ -251,9 +309,20 @@
 				DEVELOPMENT_TEAM = 2QFTJAW7V2;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = exampleAppForBreadPartnersSdk/Info.plist;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -264,10 +333,10 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 15.6;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.breadfinancial.testAppForSwift;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -295,9 +364,20 @@
 				DEVELOPMENT_TEAM = 2QFTJAW7V2;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = exampleAppForBreadPartnersSdk/Info.plist;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -308,10 +388,10 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 15.6;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.breadfinancial.testAppForSwift;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -332,25 +412,87 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		43FFB8402E8B37C100656371 /* Build configuration list for PBXProject "testAppForSwift" */ = {
+		43FFB8402E8B37C100656371 /* Build configuration list for PBXProject "exampleAppForBreadPartnersSdk" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				43FFB84E2E8B37C300656371 /* Debug */,
 				43FFB84F2E8B37C300656371 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
-		43FFB8502E8B37C300656371 /* Build configuration list for PBXNativeTarget "testAppForSwift" */ = {
+		43FFB8502E8B37C300656371 /* Build configuration list for PBXNativeTarget "exampleAppForBreadPartnersSdk" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				43FFB8512E8B37C300656371 /* Debug */,
 				43FFB8522E8B37C300656371 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		E3EDB1682EF3485D005AE3FB /* XCLocalSwiftPackageReference "../breadfinancial-brand-partners-ios-swift" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "../breadfinancial-brand-partners-ios-swift";
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E339BF512EE9FF7800F7FB5C /* BreadPartnersSDKSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BreadPartnersSDKSwift;
+		};
+		E346ECA52EBBAE890037771D /* BreadPartnersSDKSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BreadPartnersSDKSwift;
+		};
+		E3830E432ED626C40058E3E3 /* BreadPartnersSDKSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BreadPartnersSDKSwift;
+		};
+		E3830E6E2ED778930058E3E3 /* BreadPartnersSDKSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BreadPartnersSDKSwift;
+		};
+		E38721BA2ECB820000D74561 /* BreadPartnersSDKSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BreadPartnersSDKSwift;
+		};
+		E38721C72ECB867F00D74561 /* BreadPartnersSDKSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BreadPartnersSDKSwift;
+		};
+		E38721D42ECBAB5200D74561 /* BreadPartnersSDKSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BreadPartnersSDKSwift;
+		};
+		E38721E12ECBB0AD00D74561 /* BreadPartnersSDKSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BreadPartnersSDKSwift;
+		};
+		E38721F82ECBB1E100D74561 /* BreadPartnersSDKSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BreadPartnersSDKSwift;
+		};
+		E38722052ECBB26300D74561 /* BreadPartnersSDKSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BreadPartnersSDKSwift;
+		};
+		E38722122ECBC0D500D74561 /* BreadPartnersSDKSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BreadPartnersSDKSwift;
+		};
+		E3B1268A2EE22FD30011E282 /* BreadPartnersSDKSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BreadPartnersSDKSwift;
+		};
+		E3EDB1692EF3485D005AE3FB /* BreadPartnersSDKSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BreadPartnersSDKSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 43FFB83D2E8B37C100656371 /* Project object */;
 }
